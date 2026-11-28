@@ -1,0 +1,23 @@
+apiVersion: apps/v1
+kind: ReplicaSet
+metadata:
+  name: myapp-replicaset
+  labels:
+    app: myapp
+
+spec:
+  selector:
+    matchLabels:
+      app: myapp
+      type: firstPod
+  template:
+    metadata:
+      name: myapp-pod
+      labels:
+        app: myapp
+        type: firstPod
+    spec:
+      containers:
+        - name: nginx-container
+          image: nginx
+  replicas: 5

@@ -1,0 +1,24 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: myapp-deployment
+  labels:
+    app: myFirstDeployment
+
+spec:
+  selector:
+    matchLabels:
+      app: myapp
+      type: firstPod
+  template:
+    metadata:
+      name: myapp-pod
+      labels:
+        app: myapp
+        type: firstPod
+    spec:
+      containers:
+        - name: nginx-container
+          image: nginx
+
+  replicas: 3
