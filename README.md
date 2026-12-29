@@ -40,3 +40,14 @@ kubectl get deployments,pods
 ```
 
 Replace `deployment.yml` with another filename from the table to apply a different example. The Service selects Pods with `app: myapp`; the practice Pod uses `app: nginx` and is not selected by it.
+
+## Project map
+
+| Path | Purpose |
+|---|---|
+| `deployment.yml` | Configuration or deployment manifest |
+| `pod-defination.yml` | Configuration or deployment manifest |
+| `pod-practice.yml` | Configuration or deployment manifest |
+| `rc-defination.yml` | Configuration or deployment manifest |
+| `rs-defination.yml` | Configuration or deployment manifest |
+| `service-defination.yml` | Configuration or deployment manifest |
